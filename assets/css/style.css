@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.sectionMorpion {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  h1 {
+    font-size: 100px;
+    color: white;
+  }
+}
+
+.backgroundVideo {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#gameContainer {
+  display: grid;
+  flex-wrap: wrap;
+  gap: 10px;
+  position:relative
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background-color: rgba(255, 255, 255, 0.181);
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  font-weight: 700;
+  border: 3px solid black;
+  display: flex;
+  box-shadow:
+    rgba(177, 177, 233, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  border-radius: 7px;
+}
+
+.cell img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+#btnRestart {
+  border: 3px solid black;
+  padding: 15px 50px;
+  border-radius: 7px;
+  font-size: 25px;
+  background-color: rgba(255, 255, 255, 0.489);
+  box-shadow:
+    rgba(177, 177, 233, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  cursor: pointer;
+}
+
+#btnRestart:hover {
+  background-color: rgb(1, 94, 46);
+  color: white;
+  border: 3px solid white;
+}
+
+.winContainer {
+  position: absolute;
+  top: 22%;
+  background-color: white;
+  width: 400px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  box-shadow:
+    rgba(177, 177, 233, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  background-color: rgba(255, 255, 255, 0.874);
+  border: 3px solid black;
+  border-radius: 60% 40% 70% 30% / 30% 30% 70% 70%;
+  font-size: 50px;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.smokeImg {
+  position: absolute;
+  z-index: -1;
+
+}
